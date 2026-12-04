@@ -1,6 +1,6 @@
 # FlipFlop Computing
 
-![FlipFlop Computing](./FLIPFLOP_Computing_CN.svg)
+<img src="./FLIPFLOP_Computing_CN.svg" alt="FlipFlop Computing" width="33%">
 
 We are building toward a neutral-atom quantum computer, bringing together quantum research, hardware, and software.
 
